@@ -1,0 +1,9 @@
+{
+  "name": "DramaHub",
+  "short_name": "DramaHub",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101014",
+  "theme_color": "#101014",
+  "description": "Catalogo personale di mini-drama gratuiti"
+}
